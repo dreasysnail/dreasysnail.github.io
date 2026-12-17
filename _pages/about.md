@@ -183,6 +183,22 @@ I want to build AI with genuine <strong>intuition</strong>—models that form a 
 
 <div class="news-items">
   <div class="news-item">
+    <div class="news-date-badge">Dec 2026</div>
+    <strong>8 Papers Accepted to ICLR 2027</strong>
+    Our work advances autonomous research, agent skills, efficient reasoning, and diffusion language models:
+    <ul style="margin: 8px 0 0; padding-left: 20px;">
+      <li><a href="https://openreview.net/forum?id=T4I5nd5qHf"><strong>HarnessTTT</strong></a>: Learns agent harnesses from scientific-discovery feedback while keeping the executor frozen.</li>
+      <li><a href="https://openreview.net/forum?id=spFrOKHwhv"><strong>SkillFM</strong></a>: Generates task-conditioned agent skills through single-step latent flow matching.</li>
+      <li><a href="https://openreview.net/forum?id=jBge92WJps"><strong>NF-CoT</strong></a>: Models continuous thoughts with normalizing flows for efficient reasoning with exact likelihoods and KV-cache-compatible decoding.</li>
+      <li><a href="https://openreview.net/forum?id=ERyfhFnfcY"><strong>LT2</strong></a>: Combines looped transformers, linear attention, and historical KV replay to improve the efficiency-quality trade-off.</li>
+      <li><a href="https://openreview.net/forum?id=MWwGSaKNXE"><strong>Uni-LaDiR</strong></a>: Unifies multimodal reasoning in a shared latent space to reduce the cost of switching between modalities.</li>
+      <li><a href="https://openreview.net/forum?id=8QDrmv2Qn9"><strong>LaDi-RL</strong></a>: Uses reinforcement learning over latent diffusion trajectories to improve math and code reasoning while preserving diversity.</li>
+      <li><a href="https://openreview.net/forum?id=ZZnPPrOTIA"><strong>MAPLE</strong></a>: Uses teacher-derived token dependencies to guide masked-diffusion training while preserving parallel decoding.</li>
+      <li><a href="https://openreview.net/forum?id=k9hRsLVqDf"><strong>CrossDLM</strong></a>: Distills autoregressive knowledge into diffusion language models using sequence-context-aware supervision for bidirectional reconstruction.</li>
+    </ul>
+  </div>
+
+  <div class="news-item">
     <div class="news-date-badge">Oct 2026</div>
     <strong>Senior Area Chair for ICML 2027</strong>
     I will serve as a Senior Area Chair for ICML 2027.

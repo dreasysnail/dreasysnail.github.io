@@ -338,6 +338,18 @@ You can also find my publication list from <u><a href="https://scholar.google.co
 </div>
 
 <div class="pub-year-section">
+<h2 class="year-title">2027</h2>
+{% for post in site.publications reversed %}
+  {% capture year %}{{ post.date | date:"%Y" }}{% endcapture %}
+  {% if year == "2027" %}
+  {% unless post.venue contains "arXiv" %}
+  {% include archive-single.html %}
+  {% endunless %}
+  {% endif %}
+{% endfor %}
+</div>
+
+<div class="pub-year-section">
 <h2 class="year-title">2026</h2>
 {% for post in site.publications reversed %}
   {% capture year %}{{ post.date | date:"%Y" }}{% endcapture %}

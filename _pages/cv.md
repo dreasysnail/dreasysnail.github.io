@@ -452,7 +452,7 @@ My research focuses on AutoResearch and AI scientist systems that plan, write an
     {% assign recent_pubs = site.publications | sort: "date" | reverse %}
     {% for post in recent_pubs %}
       {% assign year = post.date | date: "%Y" %}
-      {% if year == "2026" %}
+      {% if year == "2027" or year == "2026" %}
         {% unless post.venue contains "arXiv" %}
           {% unless post.venue == "Code and benchmark release" %}
           {% include archive-single.html %}
