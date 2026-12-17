@@ -164,9 +164,11 @@ redirect_from:
 
 <div class="bio-section">
 
-I am a <strong>Staff Research Scientist</strong> at <a href="https://machinelearning.apple.com">Apple MLR</a>. I build systems that <strong>close the loop between hypothesis and result</strong>: agents that write and run code, the <strong>environments and verifiers</strong> they train against, and <strong>post-training</strong> methods that let a model improve itself without a teacher. Recent work spans code agents (<a href="https://github.com/SWE-Gym/SWE-Gym">SWE-Gym</a>, <a href="https://arxiv.org/abs/2402.01030">CodeAct</a>), agentic evaluation (<a href="https://github.com/apple/ToolSandbox">ToolSandbox</a>, <a href="https://arxiv.org/abs/2603.01357">ASTRA-bench</a>), self-improvement (<a href="https://github.com/apple/ml-ssd">SSD</a>), latent reasoning (<a href="https://arxiv.org/abs/2510.04573">LaDiR</a>, <a href="https://github.com/apple/ml-clara">CLaRa</a>, <a href="https://arxiv.org/abs/2602.01705">LaDi-RL</a>), and text diffusion (<a href="https://github.com/apple/ml-diffucoder">DiffuCoder</a>, <a href="https://arxiv.org/abs/2510.01329">CADD</a>, <a href="https://arxiv.org/abs/2509.20624">FS-DFM</a>).
+I am a <strong>Research Scientist</strong> at <a href="https://ai.meta.com">Meta</a>. My current work focuses on <strong>AutoResearch and AI scientist systems</strong>: evaluating, training, and optimizing recursive self-improvement (RSI) loops, especially <strong>inference optimization</strong>, and developing <strong>latent reasoning</strong> that improves model performance without increasing latency.
 
-Before Apple, I was at <a href="https://ai.facebook.com/research/NLP/">Meta AI</a> and <a href="https://www.microsoft.com/en-us/research/group/natural-language-processing/">Microsoft Research</a>, where I worked on natural language generation and pre-training (including <a href="https://github.com/microsoft/DialoGPT">DialoGPT</a>).
+I build systems that <strong>close the loop between hypothesis and result</strong>: agents that write and run code, the <strong>environments and verifiers</strong> they train against, and <strong>post-training</strong> methods that let a model improve itself without a teacher. Recent work spans code agents (<a href="https://github.com/SWE-Gym/SWE-Gym">SWE-Gym</a>, <a href="https://arxiv.org/abs/2402.01030">CodeAct</a>), agentic evaluation (<a href="https://github.com/apple/ToolSandbox">ToolSandbox</a>, <a href="https://arxiv.org/abs/2603.01357">ASTRA-bench</a>), self-improvement (<a href="https://github.com/apple/ml-ssd">SSD</a>), latent reasoning (<a href="https://arxiv.org/abs/2510.04573">LaDiR</a>, <a href="https://github.com/apple/ml-clara">CLaRa</a>, <a href="https://arxiv.org/abs/2602.01705">LaDi-RL</a>), and text diffusion (<a href="https://github.com/apple/ml-diffucoder">DiffuCoder</a>, <a href="https://arxiv.org/abs/2510.01329">CADD</a>, <a href="https://arxiv.org/abs/2509.20624">FS-DFM</a>).
+
+Before joining Meta in May 2026, I was a <strong>Staff Research Scientist</strong> at <a href="https://machinelearning.apple.com">Apple MLR</a> (2022–2026). Previously, I worked at <a href="https://ai.meta.com">Meta AI</a> and <a href="https://www.microsoft.com/en-us/research/group/natural-language-processing/">Microsoft Research</a> on natural language generation and pre-training (including <a href="https://github.com/microsoft/DialoGPT">DialoGPT</a>).
 
 I received my <strong>Ph.D.</strong> and <strong>M.S.</strong> degrees from <a href="https://gradschool.duke.edu">Duke University</a>. Before that, I received my <strong>B.Sc. degree in Physics</strong> from <a href="http://dii.nju.edu.cn/kuangym/?lang=en">Nanjing University</a>, Kuang Yaming Honors School, in 2011.
 
@@ -220,6 +222,12 @@ I want to build AI with genuine <strong>intuition</strong>—models that form a 
     <div class="news-date-badge">Sep 2026</div>
     <strong>4 Papers Accepted to NeurIPS 2026</strong>
     Our work advances efficient generation and self-improving models, covering energy-guided distillation for few-step discrete flow matching (<a href="https://arxiv.org/abs/2605.07924"><strong>Trajectory as the Teacher</strong></a>), denoising-aware credit assignment for reinforcement learning in diffusion language models (<a href="https://arxiv.org/abs/2605.16342"><strong>DACA-GRPO</strong></a>), unified multimodal generation with language models and normalizing flows (<a href="https://arxiv.org/abs/2605.08029"><strong>STARFlow2</strong></a>), and self-training from test-time scaling (<a href="https://arxiv.org/abs/2605.11299"><strong>Primal Generation, Dual Judgment</strong></a>).
+  </div>
+
+  <div class="news-item">
+    <div class="news-date-badge">May 2026</div>
+    <strong>Joined Meta</strong>
+    I joined Meta as a Research Scientist, working on recursive self-improvement, inference optimization, and latent reasoning.
   </div>
 
   <div class="news-item">
